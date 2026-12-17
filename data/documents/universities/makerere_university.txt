@@ -1,0 +1,38 @@
+
+PLACE: Makerere University
+
+CATEGORY: University
+
+COUNTRY: Uganda
+
+CITY: Kampala
+
+AREA: Makerere Hill
+
+DESCRIPTION:
+Makerere University is a public university located
+on Makerere Hill in Kampala, Uganda. It is one of
+the country's major higher education and research
+institutions.
+
+FACILITIES AND SERVICES:
+The university has academic colleges and schools,
+administrative offices, libraries, student accommodation,
+sports facilities and other student services.
+
+LANDMARKS:
+Makerere Hill is a prominent geographical landmark
+in Kampala.
+
+LOCATION CONTEXT:
+Makerere University is situated north of Kampala's
+central business district. Mulago Hospital is located
+in the neighbouring area.
+
+SOURCE:
+Initial project reference document. Claims requiring
+operational or precise geographical verification must
+be checked against authoritative sources.
+
+LAST_VERIFIED:
+2026-12-17

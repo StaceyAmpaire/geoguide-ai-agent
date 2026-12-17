@@ -1,0 +1,32 @@
+
+PLACE: Kampala
+
+CATEGORY: City
+
+COUNTRY: Uganda
+
+DESCRIPTION:
+Kampala is the capital city of Uganda. It is an
+important administrative, commercial, educational
+and cultural centre.
+
+AREAS:
+Kampala includes numerous neighbourhoods and
+commercial areas, including Nakasero, Kololo,
+Makerere, Wandegeya, Ntinda and Nakawa.
+
+IMPORTANT PLACES:
+Important places in Kampala include Makerere
+University, the Uganda Museum, major shopping
+centres, hospitals, markets and government
+institutions.
+
+LOCATION CONTEXT:
+Kampala is located in the Central Region of Uganda,
+near the northern shores of Lake Victoria.
+
+SOURCE:
+Initial project reference document.
+
+LAST_VERIFIED:
+2026-12-17
